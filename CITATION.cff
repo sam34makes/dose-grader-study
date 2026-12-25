@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this data or code, please cite the paper.
+title: "When the grader misreads the dose: data and code"
+type: dataset
+authors:
+  - family-names: Hashemi
+    given-names: Amir
+    orcid: https://orcid.org/0009-0005-6665-2153
+repository-code: https://github.com/sam34makes/dose-grader-study
+preferred-citation:
+  type: article
+  title: "When the Grader Misreads the Dose: Decimal Commas and Persian Digits Change Automatic Scores for Language Models on Dosing Questions"
+  authors:
+    - family-names: Hashemi
+      given-names: Amir
+      orcid: https://orcid.org/0009-0005-6665-2153
+  year: 2026
+  doi: 10.5281/zenodo.25617261
+  notes: Preprint, not peer reviewed
